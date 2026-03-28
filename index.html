@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinematic Portfolio</title>
+
+  <meta name="description" content="Cinematic personal portfolio of Seng Soumey – writer, dreamer, IFL student.">
+  <meta name="keywords" content="portfolio, cinematic, writer, IFL student, personal blog">
+  <meta name="author" content="Seng Soumey">
+  <link rel="icon" href="keoo.webp">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="fade-in">
+  <div id="particles"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <h1>WELCOME TO MY WORLD…</h1>
+</div>
+
+<!-- PROGRESS BAR -->
+<div id="progress-bar"></div>
+
+<!-- CURSOR GLOW -->
+<div class="cursor-glow"></div>
+
+<!-- HEADER -->
+<header class="header">
+  <nav class="nav">
+    <a href="#home" class="nav__logo"></a>
+
+    <div class="nav__menu" id="nav-menu">
+      <ul class="nav__list">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#blog" class="nav__link">Blog</a></li>
+        <li><a href="#gallery" class="nav__link">Gallery</a></li>
+      </ul>
+    </div>
+
+    <div class="nav__toggle" id="nav-toggle">
+      <span></span><span></span><span></span>
+    </div>
+
+    <button id="music-toggle" class="theme-btn">🎵</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- ================= HOME ================= -->
+<section id="home" class="page active parallax" data-speed="0.15">
+  <section class="home" style="flex-direction:column;align-items:center;gap:40px;">
+
+    <div class="home__top-row reveal" style="display:flex;align-items:center;gap:30px;flex-wrap:wrap;justify-content:center;">
+
+      <div class="home__information" style="text-align:center;">
+        <span>Hello, my name is</span>
+        <h1 id="typewriter"></h1>
+        <span class="subtitle">IFL Student</span>
+
+        <a href="#" class="home__button ripple-btn">
+          𝙄 𝙖𝙢 𝙖 𝙙𝙪𝙘𝙠, 𝙝𝙚𝙝𝙚 🦆
+        </a>
+      </div>
+
+      <div class="home__img">
+        <img src="img02.jpg" alt="Profile" loading="lazy">
+      </div>
+
+      <div class="home__social">
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+
+    </div>
+
+    <div class="home__essay-row reveal" style="position:relative;max-width:720px;width:100%;margin-top:20px;display:flex;align-items:flex-start;gap:10px;">
+
+      <button class="edit-btn" id="homeEditBtn" style="flex-shrink:0;">✏️ Edit Essay</button>
+
+      <div class="home__essay writing" style="text-align:left;flex:1;">
+        <p>
+          Welcome to my little corner of the internet. Here, I share my thoughts, my stories, and the moments
+          that make me who I am.
+        </p>
+        <p>
+          Every word I write is a piece of my heart. Thank you for visiting.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="page parallax" data-speed="0.2">
+  <div class="writing reveal">
+    <h1>About Me</h1>
+    <div class="date">Written from the heart</div>
+    <p>I’m not perfect. I overthink, I feel deeply.</p>
+    <blockquote>“Some people write to be heard. I write so I don’t disappear.”</blockquote>
+    <p>This space is where I put my truth.</p>
+  </div>
+</section>
+
+<!-- ================= BLOG ================= -->
+<section id="blog" class="page parallax" data-speed="0.25">
+  <div class="writing reveal">
+    <h1>My Thoughts</h1>
+    <div class="date">A shared diary</div>
+    <p>Today I realized loving someone is not about holding them.</p>
+    <blockquote>“If you’re reading this, maybe you understand me more than most.”</blockquote>
+    <p>I’ll keep writing.</p>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery" class="page parallax" data-speed="0.2">
+  <div class="writing reveal">
+    <h1>My Gallery</h1>
+    <div class="date">Saved Memories</div>
+
+   <!-- PICTURES HEADING -->
+<div class="gallery-filters">
+  <h2 style="color:white; font-size:1.3rem;">Pictures</h2>
+</div>
+
+    <!-- UPLOAD -->
+    <div class="upload-wrapper">
+      <label for="imageUpload" class="upload-btn ripple-btn">
+        ADD MEMORIES ❤️
+      </label>
+      <input type="file" id="imageUpload" accept="image/*" multiple>
+    </div>
+
+    <!-- GALLERY GRID -->
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- SLIDESHOW MODAL -->
+<div id="slideshowModal">
+  <span id="closeSlide">×</span>
+  <img id="slideImage" alt="Gallery Image">
+  <div class="slide-controls">
+    <button id="prevSlide">⟨</button>
+    <button id="nextSlide">⟩</button>
+  </div>
+</div>
+
+</main>
+
+<!-- SCROLL TOP -->
+<button id="scrollTopBtn">↑</button>
+
+<!-- IMAGE MODAL -->
+<div id="imgModal">
+  <img id="modalImg">
+</div>
+
+<script src="script.js"></script>
+<div class="mouse-light"></div>
+</body>
+</html>
